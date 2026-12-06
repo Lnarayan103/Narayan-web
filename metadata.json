@@ -1,0 +1,6 @@
+{
+  "name": "Narayan Browser",
+  "description": "Privacy-focused Android web browser built with Jetpack Compose, Chromium WebView, multi-tab management, and secure navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

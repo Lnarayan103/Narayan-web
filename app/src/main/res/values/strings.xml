@@ -1,0 +1,196 @@
+<resources>
+    <string name="app_name">Narayan Browser</string>
+    <string name="brand_title">Narayan</string>
+    <string name="brand_subtitle">Independent Search &amp; Browser</string>
+
+    <!-- Address Bar & Navigation -->
+    <string name="address_bar_placeholder">Search or enter website URL</string>
+    <string name="address_bar_private_placeholder">Private search or URL</string>
+    <string name="private_badge_label">Private</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_stop_loading">Stop loading page</string>
+    <string name="cd_home">Browser home</string>
+    <string name="cd_tabs">Switch tabs</string>
+    <string name="cd_more_options">More browser options</string>
+    <string name="cd_clear_address">Clear address bar</string>
+    <string name="cd_security_status">Connection security status</string>
+    <string name="cd_new_tab">Open new tab</string>
+    <string name="cd_new_private_tab">Open new private tab</string>
+    <string name="cd_close_tab">Close tab</string>
+    <string name="cd_close_switcher">Close tab switcher</string>
+    <string name="cd_narayan_logo">Narayan Browser emblem</string>
+    <string name="cd_bookmark_page">Bookmark this page</string>
+    <string name="cd_remove_bookmark">Remove bookmark</string>
+    <string name="cd_open_in_new_tab">Open in new tab</string>
+    <string name="cd_edit_bookmark">Edit bookmark</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_refresh_downloads">Refresh download status</string>
+
+    <!-- Menu Actions -->
+    <string name="menu_new_tab">New tab</string>
+    <string name="menu_new_private_tab">New private tab</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_history">History</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_add_bookmark">Add bookmark</string>
+    <string name="menu_remove_bookmark">Bookmarked</string>
+    <string name="menu_desktop_site">Desktop site</string>
+    <string name="menu_find_in_page">Find in page</string>
+    <string name="menu_share_url">Share link</string>
+    <string name="menu_copy_url">Copy link</string>
+    <string name="menu_theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Find in Page -->
+    <string name="find_in_page_placeholder">Find on this page…</string>
+    <string name="cd_find_previous">Previous match</string>
+    <string name="cd_find_next">Next match</string>
+    <string name="cd_close_find">Close find in page</string>
+
+    <!-- Home Screen -->
+    <string name="home_new_tab_title">New Tab</string>
+    <string name="home_private_tab_title">Private Tab</string>
+    <string name="home_quick_access">Quick Access</string>
+    <string name="home_recent_searches">Recent Searches</string>
+    <string name="home_saved_bookmarks">Saved Bookmarks</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_clear">Clear</string>
+    <string name="home_search_cta">Search or enter address</string>
+    <string name="home_private_search_cta">Search privately or enter URL</string>
+    <string name="home_privacy_banner_title">Hardened WebView Session</string>
+    <string name="home_privacy_banner_desc">Strict TLS validation, file-access isolation, and safe scheme filtering active.</string>
+    <string name="private_home_title">Private Browsing</string>
+    <string name="private_home_subtitle">Browsing history, searches, and private tabs are never saved to this device. When you close all private tabs, Narayan clears private session cookies and site storage.</string>
+    <string name="private_home_note">Note: Private mode isolates local browser storage subject to Android WebView capabilities. Websites, networks, and ISPs can still see your connection.</string>
+
+    <!-- Tab Switcher -->
+    <string name="tabs_title_single">1 Tab</string>
+    <string name="tabs_title_plural">%1$d Tabs</string>
+    <string name="tabs_segment_standard">Standard (%1$d)</string>
+    <string name="tabs_segment_private">Private (%1$d)</string>
+    <string name="tabs_close_all">Close all</string>
+    <string name="tabs_close_private">Close private</string>
+    <string name="tabs_new_tab_fab">New Tab</string>
+    <string name="tabs_new_private_fab">New Private Tab</string>
+    <string name="tabs_empty_private_title">No private tabs open</string>
+    <string name="tabs_empty_private_desc">Open a private tab to browse without saving local history, searches, or persistent tabs.</string>
+
+    <!-- Bookmarks Manager -->
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmarks_search_hint">Search bookmarks…</string>
+    <string name="bookmarks_empty_title">No bookmarks yet</string>
+    <string name="bookmarks_empty_desc">Save websites from the address bar or menu to access them quickly here.</string>
+    <string name="bookmarks_edit_title">Edit Bookmark</string>
+    <string name="bookmarks_field_title">Title</string>
+    <string name="bookmarks_field_url">URL</string>
+    <string name="bookmarks_field_folder">Folder</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- History Manager -->
+    <string name="history_title">Browsing History</string>
+    <string name="history_search_hint">Search history…</string>
+    <string name="history_empty_title">No browsing history</string>
+    <string name="history_empty_desc">Websites you visit in standard tabs appear here. Private tabs are never recorded.</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_confirm_title">Clear browsing history?</string>
+    <string name="history_clear_confirm_desc">This permanently removes all saved page visits from this device.</string>
+    <string name="action_clear">Clear</string>
+
+    <!-- Download Manager -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_desc">Files you download from websites will appear here with status and quick open actions.</string>
+    <string name="downloads_clear_confirm_title">Clear download list?</string>
+    <string name="downloads_clear_confirm_desc">Removes download records from Narayan Browser. Files already saved in Android Downloads remain on your device.</string>
+    <string name="download_confirm_title">Download file?</string>
+    <string name="download_confirm_action">Download</string>
+    <string name="download_confirm_private_note">Started from a private tab. Regular session cookies will not be sent with this download request.</string>
+    <string name="download_status_pending">Pending</string>
+    <string name="download_status_running">Downloading</string>
+    <string name="download_status_completed">Completed</string>
+    <string name="download_status_failed">Failed</string>
+    <string name="download_status_cancelled">Cancelled</string>
+    <string name="action_open">Open</string>
+
+    <!-- Security & Errors -->
+    <string name="security_sheet_title">Connection Security</string>
+    <string name="security_https_title">Connection is encrypted (HTTPS)</string>
+    <string name="security_https_desc">Your connection to this site uses TLS encryption verified by Android system trust stores.</string>
+    <string name="security_http_title">Connection is not encrypted (HTTP)</string>
+    <string name="security_http_desc">Information sent over HTTP is not encrypted. Avoid entering passwords or sensitive data.</string>
+    <string name="security_home_title">Narayan Browser Home</string>
+    <string name="security_home_desc">Internal browser page. No external network traffic is active on this tab.</string>
+    <string name="security_ssl_error_title">Certificate Verification Failed</string>
+    <string name="security_ssl_error_desc">This website presented an invalid or untrusted TLS certificate. Narayan Browser blocked the connection to protect your security.</string>
+    <string name="security_protections_header">Active WebView Protections</string>
+    <string name="security_protection_file_access">Local file &amp; content URI access disabled</string>
+    <string name="security_protection_tls">Automatic TLS bypass permanently disabled</string>
+    <string name="security_protection_js">No exposed native JavaScript bridges</string>
+    <string name="security_protection_safe_browsing">Safe Browsing &amp; URL scheme guard enabled</string>
+    <string name="security_protection_private">Private tab: isolated session, zero history persistence</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_go_home">Back to Home</string>
+    <string name="action_back_to_safety">Back to safety</string>
+
+    <!-- Error Page -->
+    <string name="error_page_title">This page could not be loaded</string>
+    <string name="error_scheme_blocked_title">Blocked Unsafe Link</string>
+    <string name="error_scheme_blocked_desc">Navigation to unsupported or unsafe URL schemes is restricted by Narayan Browser security policy.</string>
+
+    <!-- Phase 3: Narayan Search & Settings -->
+    <string name="menu_settings">Settings</string>
+    <string name="search_narayan_placeholder">Search with Narayan…</string>
+    <string name="search_loading_category">Searching %1$s on Narayan Search…</string>
+    <string name="search_server_not_configured_title">Narayan Search Server Not Configured</string>
+    <string name="search_server_not_configured_desc">Set your self-hosted Narayan Search backend URL in Settings to query Web, AI, Images, PDFs, News, Videos, and live suggestions—or search immediately via your fallback web provider.</string>
+    <string name="search_backend_error_title">Narayan Search Unavailable</string>
+    <string name="search_no_results_title">No Results Found</string>
+    <string name="search_no_results_desc">No %2$s results matched \"%1$s\" on your Narayan Search server.</string>
+    <string name="search_results_meta">%1$d results • %2$d ms</string>
+    <string name="search_ai_summary_title">Narayan AI Summary</string>
+    <string name="search_open_on_fallback">Search on %1$s in Browser</string>
+    <string name="search_configure_server">Configure Server</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_search_server_title">Narayan Search Backend</string>
+    <string name="settings_search_server_desc">Connect to your self-hosted Narayan Search API server.</string>
+    <string name="settings_server_url_label">Search server URL</string>
+    <string name="settings_test_connection">Test Server</string>
+    <string name="settings_clear_server">Clear Server URL</string>
+    <string name="settings_testing_status">Checking backend connectivity…</string>
+    <string name="settings_health_connected">Connected • %1$d ms</string>
+    <string name="settings_endpoints_header">Expected API Endpoints</string>
+    <string name="settings_fallback_title">Optional Fallback Provider</string>
+    <string name="settings_fallback_desc">Used when you choose fallback web search while your Narayan backend is offline or unconfigured.</string>
+
+    <!-- Phase 4: Rich Search Category Views & AI Search -->
+    <string name="search_load_more">Load more results</string>
+    <string name="search_loading_more">Loading more…</string>
+    <string name="ai_citations_header">Cited Sources</string>
+    <string name="ai_follow_ups_header">Ask a follow-up</string>
+    <string name="ai_related_sources_header">Supporting Results</string>
+    <string name="ai_copy_answer">Copy answer</string>
+    <string name="ai_answer_copied">AI answer copied to clipboard</string>
+    <string name="ai_model_badge">Model: %1$s</string>
+    <string name="pdf_badge">PDF</string>
+    <string name="pdf_pages_label">%1$d pages</string>
+    <string name="pdf_action_view">Open PDF</string>
+    <string name="pdf_action_download">Download</string>
+    <string name="image_preview_open_source">Open source page</string>
+    <string name="image_preview_download">Download image</string>
+    <string name="cd_close_preview">Close image preview</string>
+    <string name="news_top_story_badge">Top Story</string>
+    <string name="video_action_watch">Watch in Browser</string>
+    <string name="cd_play_video">Play video in browser</string>
+
+    <!-- Snackbars & Share -->
+    <string name="snackbar_url_copied">Link copied to clipboard</string>
+    <string name="snackbar_external_app_unavailable">No installed app can open this link</string>
+    <string name="share_chooser_title">Share link via</string>
+</resources>
